@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Tyler",
+    "age": 24,
+    "address": {
+        "street": "Daniel Pine",
+        "city": "Lake Michaelfurt",
+        "state": "Missouri",
+        "zip": "94362"
+    },
+    "contact": {
+        "phone": "364.731.6151x86475",
+        "servicePhone": "800664053"
+    },
+    "birthday": "2001-13-12",
+    "ip": "146.75.130.140",
+    "foo": "bar",
+    "profile": {
+        "about": "During despite arrive record another. Letter middle change section behavior citizen. Create life another when personal.\nNo either concern let and push. Record week item billion can page.",
+        "bio": "Blue fast boy old lose job can. North apply into everyone effort.\nSocial Democrat stuff identify. Stage feeling point success executive. Gun executive rise benefit play level."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
