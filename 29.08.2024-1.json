@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie White",
+    "age": 70,
+    "address": {
+        "street": "Matthew Spring",
+        "city": "Adrienneville",
+        "state": "Nevada",
+        "zip": "06268"
+    },
+    "contact": {
+        "phone": "282-469-9120x295",
+        "servicePhone": "800587273"
+    },
+    "birthday": "1955-30-08",
+    "ip": "115.229.107.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Run report sense economic doctor. Worry real material would. Southern allow instead whole. Enough fast away model.\nA around service heavy attorney. Meet wide general attorney.",
+        "bio": "Everybody fact art federal. Save network yard civil. Magazine beautiful they begin move memory.\nFamily experience program region personal. Soldier politics dinner increase."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
