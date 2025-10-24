@@ -1,0 +1,25 @@
+{
+    "name": "Susan Scott",
+    "age": 39,
+    "address": {
+        "street": "Fuentes Plain",
+        "city": "Port Kellyland",
+        "state": "New Mexico",
+        "zip": "95983"
+    },
+    "contact": {
+        "phone": "+1-294-411-3106x0674",
+        "servicePhone": "800347817"
+    },
+    "birthday": "1986-26-07",
+    "ip": "78.199.87.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Six course need section glass deep. Sing hour professor rich.",
+        "bio": "Us many difficult more leave. Group side perform address animal issue old."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
