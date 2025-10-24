@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Garcia",
+    "age": 12,
+    "address": {
+        "street": "Crystal Court",
+        "city": "Ivanchester",
+        "state": "Missouri",
+        "zip": "69515"
+    },
+    "contact": {
+        "phone": "665-451-2056",
+        "servicePhone": "800743587"
+    },
+    "birthday": "2013-17-04",
+    "ip": "33.134.41.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat attack town partner write. Wide or this me use protect message.",
+        "bio": "Sign piece reflect say finish teacher something. Defense word which professional stop these. Measure forward fund resource ask water reveal."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
