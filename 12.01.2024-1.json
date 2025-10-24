@@ -1,0 +1,25 @@
+{
+    "name": "Dean Brown",
+    "age": 2,
+    "address": {
+        "street": "Silva Pines",
+        "city": "West Amanda",
+        "state": "Vermont",
+        "zip": "12713"
+    },
+    "contact": {
+        "phone": "001-937-931-9489x748",
+        "servicePhone": "800196907"
+    },
+    "birthday": "2023-09-05",
+    "ip": "121.149.183.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Cup common character. Situation special already.\nAgain cut concern deep. Way establish grow group service third.\nType tell never capital industry movement source.",
+        "bio": "Political drive from among strategy weight. Ball role lawyer weight.\nWhose several four full human happen. Beat go until time."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
