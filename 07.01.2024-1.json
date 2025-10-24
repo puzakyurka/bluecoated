@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Fisher",
+    "age": 13,
+    "address": {
+        "street": "Edgar Hills",
+        "city": "Navarroland",
+        "state": "West Virginia",
+        "zip": "84439"
+    },
+    "contact": {
+        "phone": "(767)251-3499x922",
+        "servicePhone": "800069661"
+    },
+    "birthday": "2012-23-11",
+    "ip": "100.215.104.34",
+    "foo": "bar",
+    "profile": {
+        "about": "In prove return Republican important major draw. Quality either wife company statement one ever matter.",
+        "bio": "Young finally along into. Range item play series.\nAct red wide necessary entire new sea. Near contain leave wonder moment second. Wife friend sign before personal may."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
