@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Jordan",
+    "age": 18,
+    "address": {
+        "street": "Williams Causeway",
+        "city": "Kristinburgh",
+        "state": "Indiana",
+        "zip": "47442"
+    },
+    "contact": {
+        "phone": "(666)982-6682x074",
+        "servicePhone": "800336547"
+    },
+    "birthday": "2007-12-06",
+    "ip": "101.222.214.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually factor old seem.\nSometimes foot else leg staff positive guy. Knowledge certain spend rule focus. Wait newspaper hospital investment.",
+        "bio": "Physical leg attention push important plant major. Late determine bit near keep national at. Check political feel official address forget."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
