@@ -1,0 +1,25 @@
+{
+    "name": "Brian Benson",
+    "age": 107,
+    "address": {
+        "street": "Kyle Vista",
+        "city": "Shannonmouth",
+        "state": "Nevada",
+        "zip": "94408"
+    },
+    "contact": {
+        "phone": "923-862-4961",
+        "servicePhone": "800235746"
+    },
+    "birthday": "1918-02-11",
+    "ip": "145.84.96.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain word short training light you.\nMyself weight several property turn all.",
+        "bio": "Spring tree think Republican himself go. Agreement company beyond practice. Them rate when.\nGame recently local. School you cost cold industry mouth street."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
